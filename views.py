@@ -477,6 +477,13 @@ def about_page():
     <p>To build a simple, explainable rule-based expert system that extracts technical skills from a resume, compares them with a job profile,
     calculates a transparent skill-alignment score and recommends what to learn next.</p></div>""")
     st.write("")
+    team = [("Kartik Pathak", "2K25CSUN01031"), ("Kamal Singh", "2K25CSUN01028"), ("Deepak Kumar", "2K25CSUN01016"),
+            ("Abhay Kumar", "2K25CSUN01001"), ("Vaibhav Vashishth", "2K25CSUN01065")]
+    members = "".join(f'<div class="sh-metric"><div class="l" style="margin:0 0 0.2rem 0">{escape(roll)}</div>'
+                      f'<div style="font-weight:700">{escape(name)}</div></div>' for name, roll in team)
+    ui.html_block(f'<div class="sh-card" style="height:auto"><h4 style="margin-top:0">Team members</h4>'
+                  f'<div class="sh-metrics" style="margin-bottom:0">{members}</div></div>')
+    st.write("")
     c1, c2 = st.columns(2, gap="large")
     with c1:
         ui.html_block(f"""
