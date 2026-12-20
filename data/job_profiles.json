@@ -1,0 +1,271 @@
+{
+  "job_profiles": [
+    {
+      "id": "software_developer",
+      "name": "Software Developer",
+      "description": "Designs, writes, tests and maintains software applications using sound programming fundamentals.",
+      "experience": "Illustrative: fresher or 0-2 years; academic projects or an internship are a good starting point.",
+      "required": [
+        "Data Structures",
+        "Algorithms",
+        "OOP",
+        "SQL",
+        "Git"
+      ],
+      "preferred": [
+        "Python",
+        "Java",
+        "C++",
+        "Linux",
+        "REST API",
+        "Agile",
+        "Operating Systems"
+      ],
+      "tools": [
+        "GitHub",
+        "Docker",
+        "Postman"
+      ]
+    },
+    {
+      "id": "python_developer",
+      "name": "Python Developer",
+      "description": "Builds scripts, automation tools and web back ends using Python and its ecosystem.",
+      "experience": "Illustrative: fresher or 0-2 years; academic projects or an internship are a good starting point.",
+      "required": [
+        "Python",
+        "OOP",
+        "Data Structures",
+        "SQL",
+        "Git"
+      ],
+      "preferred": [
+        "Flask",
+        "Django",
+        "REST API",
+        "Pandas",
+        "FastAPI",
+        "Linux"
+      ],
+      "tools": [
+        "GitHub",
+        "Docker",
+        "Postman",
+        "Jupyter Notebook"
+      ]
+    },
+    {
+      "id": "java_developer",
+      "name": "Java Developer",
+      "description": "Develops enterprise and back-end applications using Java and related frameworks.",
+      "experience": "Illustrative: fresher or 0-2 years; academic projects or an internship are a good starting point.",
+      "required": [
+        "Java",
+        "OOP",
+        "Data Structures",
+        "SQL",
+        "Git"
+      ],
+      "preferred": [
+        "Spring Boot",
+        "REST API",
+        "MySQL",
+        "Software Testing",
+        "Docker"
+      ],
+      "tools": [
+        "GitHub",
+        "Postman",
+        "Linux"
+      ]
+    },
+    {
+      "id": "data_analyst",
+      "name": "Data Analyst",
+      "description": "Collects, cleans and analyses data to produce reports, dashboards and business insights.",
+      "experience": "Illustrative: fresher or 0-2 years; analysis projects or a dashboard portfolio help.",
+      "required": [
+        "SQL",
+        "Excel",
+        "Statistics",
+        "Data Visualization",
+        "Python"
+      ],
+      "preferred": [
+        "Pandas",
+        "NumPy",
+        "Power BI",
+        "Tableau",
+        "Data Cleaning",
+        "Matplotlib"
+      ],
+      "tools": [
+        "Jupyter Notebook",
+        "MySQL"
+      ]
+    },
+    {
+      "id": "ml_engineer",
+      "name": "Machine Learning Engineer",
+      "description": "Builds, trains and evaluates machine learning models and prepares them for use.",
+      "experience": "Illustrative: fresher to 2 years; ML projects, notebooks or competitions are valued.",
+      "required": [
+        "Python",
+        "Machine Learning",
+        "Pandas",
+        "NumPy",
+        "Scikit-learn",
+        "Statistics"
+      ],
+      "preferred": [
+        "Deep Learning",
+        "TensorFlow",
+        "PyTorch",
+        "NLP",
+        "Computer Vision",
+        "Data Cleaning",
+        "Git"
+      ],
+      "tools": [
+        "Jupyter Notebook",
+        "Docker",
+        "GitHub"
+      ]
+    },
+    {
+      "id": "frontend_developer",
+      "name": "Frontend Developer",
+      "description": "Creates responsive, user-friendly interfaces for websites and web applications.",
+      "experience": "Illustrative: fresher or 0-2 years; academic projects or an internship are a good starting point.",
+      "required": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Git"
+      ],
+      "preferred": [
+        "TypeScript",
+        "Bootstrap",
+        "Tailwind CSS",
+        "REST API",
+        "Angular"
+      ],
+      "tools": [
+        "GitHub",
+        "Postman"
+      ]
+    },
+    {
+      "id": "backend_developer",
+      "name": "Backend Developer",
+      "description": "Builds server-side logic, APIs and database layers that power applications.",
+      "experience": "Illustrative: fresher or 0-2 years; academic projects or an internship are a good starting point.",
+      "required": [
+        "REST API",
+        "SQL",
+        "DBMS",
+        "OOP",
+        "Git"
+      ],
+      "preferred": [
+        "Node.js",
+        "Express.js",
+        "Django",
+        "Flask",
+        "Spring Boot",
+        "MongoDB",
+        "PostgreSQL",
+        "Cloud Computing"
+      ],
+      "tools": [
+        "Docker",
+        "Linux",
+        "Postman"
+      ]
+    },
+    {
+      "id": "fullstack_developer",
+      "name": "Full Stack Developer",
+      "description": "Works on both the user interface and the server side of web applications.",
+      "experience": "Illustrative: fresher or 0-2 years; academic projects or an internship are a good starting point.",
+      "required": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Node.js",
+        "SQL",
+        "Git"
+      ],
+      "preferred": [
+        "MongoDB",
+        "Express.js",
+        "REST API",
+        "TypeScript",
+        "Cloud Computing"
+      ],
+      "tools": [
+        "GitHub",
+        "Docker",
+        "Postman"
+      ]
+    },
+    {
+      "id": "cybersecurity_analyst",
+      "name": "Cybersecurity Analyst",
+      "description": "Monitors systems, identifies vulnerabilities and helps protect data and networks from threats.",
+      "experience": "Illustrative: fresher to 2 years; lab practice (CTFs, home labs) and certifications help.",
+      "required": [
+        "Cybersecurity",
+        "Computer Networks",
+        "Linux",
+        "Network Security",
+        "Cryptography",
+        "Risk Assessment"
+      ],
+      "preferred": [
+        "Penetration Testing",
+        "SIEM",
+        "Incident Response",
+        "OWASP",
+        "Python",
+        "Shell Scripting"
+      ],
+      "tools": [
+        "Wireshark",
+        "Nmap",
+        "Kali Linux",
+        "Metasploit",
+        "Burp Suite"
+      ]
+    },
+    {
+      "id": "database_administrator",
+      "name": "Database Administrator",
+      "description": "Installs, secures, tunes and backs up databases so that data stays available and reliable.",
+      "experience": "Illustrative: fresher to 2 years; hands-on practice with one major database is expected.",
+      "required": [
+        "DBMS",
+        "SQL",
+        "Database Design",
+        "Query Optimization",
+        "Backup and Recovery",
+        "Database Administration"
+      ],
+      "preferred": [
+        "PL/SQL",
+        "Linux",
+        "Shell Scripting",
+        "MongoDB",
+        "Cloud Computing"
+      ],
+      "tools": [
+        "MySQL",
+        "PostgreSQL",
+        "Oracle",
+        "SQL Server"
+      ]
+    }
+  ]
+}

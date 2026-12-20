@@ -1,0 +1,110 @@
+{
+  "parameters": {
+    "required_weight": 0.8,
+    "preferred_weight": 0.2,
+    "min_resume_words": 40,
+    "min_skills_detected": 3,
+    "alternative_role_min_score": 40,
+    "alternative_role_count": 3,
+    "bands": [
+      {
+        "min": 80,
+        "label": "Strong Match",
+        "color": "#22c55e",
+        "message": "The resume shows strong skill alignment with the selected role."
+      },
+      {
+        "min": 60,
+        "label": "Good Match",
+        "color": "#4f8cff",
+        "message": "The resume shows good alignment, with a few skills left to strengthen."
+      },
+      {
+        "min": 40,
+        "label": "Partial Match",
+        "color": "#f59e0b",
+        "message": "The resume covers part of the role's skills; several gaps remain."
+      },
+      {
+        "min": 0,
+        "label": "Needs Improvement",
+        "color": "#ef4444",
+        "message": "Many required skills are not visible in the resume yet."
+      }
+    ]
+  },
+  "rules": [
+    {
+      "id": "R1",
+      "name": "Insufficient Information",
+      "if": "the resume has fewer than 40 words OR fewer than 3 recognised skills",
+      "then": "show a limitation message because the score may not reflect the candidate's real skills"
+    },
+    {
+      "id": "R2",
+      "name": "Required Skill Matching",
+      "if": "a required skill of the role is found among the resume skills",
+      "then": "mark the skill as MATCHED, otherwise mark it as MISSING"
+    },
+    {
+      "id": "R3",
+      "name": "Preferred Skill Matching",
+      "if": "a preferred skill of the role is found among the resume skills",
+      "then": "mark the skill as MATCHED, otherwise mark it as MISSING"
+    },
+    {
+      "id": "R4",
+      "name": "Full Required Coverage",
+      "if": "ALL required skills are present",
+      "then": "conclude that the resume demonstrates strong alignment with the role"
+    },
+    {
+      "id": "R5",
+      "name": "Required Skill Gap",
+      "if": "SOME required skills are missing",
+      "then": "list them as HIGH-priority learning needs"
+    },
+    {
+      "id": "R6",
+      "name": "Preferred Skill Gap",
+      "if": "SOME preferred skills are missing",
+      "then": "list them as MEDIUM-priority optional improvements"
+    },
+    {
+      "id": "R7",
+      "name": "Weighted Match Score",
+      "if": "the role has both required and preferred skills",
+      "then": "score = 80% x required match + 20% x preferred match (preferred skills increase the score)"
+    },
+    {
+      "id": "R8",
+      "name": "Role Without Preferred Skills",
+      "if": "the role has no preferred skills",
+      "then": "give the required skills 100% of the weight"
+    },
+    {
+      "id": "R9",
+      "name": "Match Category",
+      "if": "the score falls inside a band (80+, 60-79, 40-59, below 40)",
+      "then": "assign Strong, Good, Partial or Needs Improvement"
+    },
+    {
+      "id": "R10",
+      "name": "Alternative Roles",
+      "if": "another job profile scores at least 40% with the same skills",
+      "then": "suggest it as an alternative role"
+    },
+    {
+      "id": "R11",
+      "name": "Experience Indicators",
+      "if": "the resume mentions projects, internships, certifications or similar evidence",
+      "then": "note them as supporting evidence (not scored); otherwise recommend adding them"
+    },
+    {
+      "id": "R12",
+      "name": "Tools Awareness",
+      "if": "the role lists relevant tools",
+      "then": "report which tools were found in the resume (not scored)"
+    }
+  ]
+}

@@ -1,0 +1,1012 @@
+{
+  "skills": [
+    {
+      "name": "Python",
+      "category": "Programming Languages",
+      "aliases": [
+        "Python3",
+        "Python 3"
+      ],
+      "learn": [
+        "Syntax, loops, functions and modules",
+        "Lists, dictionaries and file handling",
+        "OOP and exception handling in Python"
+      ]
+    },
+    {
+      "name": "Java",
+      "category": "Programming Languages",
+      "aliases": [
+        "Core Java",
+        "Java SE"
+      ],
+      "learn": [
+        "Java syntax, classes and objects",
+        "Collections framework and exceptions",
+        "Multithreading and JDBC basics"
+      ]
+    },
+    {
+      "name": "C",
+      "category": "Programming Languages",
+      "aliases": [
+        "C Programming",
+        "C Language",
+        "ANSI C"
+      ],
+      "learn": [
+        "Pointers, arrays and strings",
+        "Structures and file handling",
+        "Dynamic memory management"
+      ],
+      "skip_name": true,
+      "patterns": [
+        "(?<![A-Za-z0-9+#.])C(?![A-Za-z0-9+#.])(?=\\s*[,/|;\\u2022\\u00b7&]|\\s+and\\s+(?:C\\+\\+|C#|Java|Python|SQL|HTML|JavaScript))",
+        "(?<=[:,/|;\\u2022\\u00b7])\\s*C(?![A-Za-z0-9+#])",
+        "(?:(?<=Java and )|(?<=Python and )|(?<=SQL and )|(?<=HTML and )|(?<=C\\+\\+ and ))C(?![A-Za-z0-9+#])"
+      ]
+    },
+    {
+      "name": "C++",
+      "category": "Programming Languages",
+      "aliases": [
+        "CPP"
+      ],
+      "learn": [
+        "STL containers and algorithms",
+        "Classes, inheritance and polymorphism",
+        "Templates and memory management"
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "category": "Programming Languages",
+      "aliases": [
+        "ECMAScript",
+        "ES6",
+        "Vanilla JS"
+      ],
+      "learn": [
+        "ES6 features (let/const, arrow functions)",
+        "DOM manipulation and events",
+        "Promises, async/await and the fetch API"
+      ],
+      "patterns": [
+        "(?<![A-Za-z0-9+#./-])(?<!React )(?<!Node )(?<!Express )(?<!Vue )JS(?![A-Za-z0-9+#])"
+      ],
+      "typed_aliases": [
+        "JS"
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "category": "Programming Languages",
+      "aliases": [],
+      "learn": [
+        "Static types and interfaces",
+        "Generics and type narrowing",
+        "Using TypeScript with React or Node.js"
+      ]
+    },
+    {
+      "name": "HTML",
+      "category": "Programming Languages",
+      "aliases": [
+        "HTML5"
+      ],
+      "learn": [
+        "Semantic HTML5 tags",
+        "Forms and accessibility",
+        "Building a multi-section web page"
+      ]
+    },
+    {
+      "name": "CSS",
+      "category": "Programming Languages",
+      "aliases": [
+        "CSS3"
+      ],
+      "learn": [
+        "Flexbox and Grid",
+        "Responsive design with media queries",
+        "CSS variables and animations"
+      ]
+    },
+    {
+      "name": "SQL",
+      "category": "Programming Languages",
+      "aliases": [
+        "Structured Query Language"
+      ],
+      "learn": [
+        "SELECT, WHERE, GROUP BY and ORDER BY",
+        "JOINs and subqueries",
+        "Indexes, views and transactions"
+      ]
+    },
+    {
+      "name": "PL/SQL",
+      "category": "Programming Languages",
+      "aliases": [
+        "PLSQL",
+        "PL-SQL"
+      ],
+      "learn": [
+        "Procedures and functions",
+        "Cursors and triggers",
+        "Exception handling in PL/SQL"
+      ]
+    },
+    {
+      "name": "Shell Scripting",
+      "category": "Programming Languages",
+      "aliases": [
+        "Bash",
+        "Bash Scripting",
+        "Shell Script"
+      ],
+      "learn": [
+        "Bash variables, loops and conditions",
+        "Text tools: grep, sed and awk",
+        "Automating tasks with cron"
+      ]
+    },
+    {
+      "name": "React",
+      "category": "Web & Frameworks",
+      "aliases": [
+        "React.js",
+        "ReactJS",
+        "React JS"
+      ],
+      "learn": [
+        "Components, props and state",
+        "Hooks (useState, useEffect)",
+        "Routing and API calls in React"
+      ]
+    },
+    {
+      "name": "Angular",
+      "category": "Web & Frameworks",
+      "aliases": [
+        "AngularJS",
+        "Angular.js"
+      ],
+      "learn": [
+        "Components and modules",
+        "Services and dependency injection",
+        "Routing and the HTTP client"
+      ]
+    },
+    {
+      "name": "Node.js",
+      "category": "Web & Frameworks",
+      "aliases": [
+        "NodeJS",
+        "Node JS",
+        "Node"
+      ],
+      "learn": [
+        "Node runtime and npm",
+        "Building servers with Express",
+        "Asynchronous programming and file handling"
+      ]
+    },
+    {
+      "name": "Express.js",
+      "category": "Web & Frameworks",
+      "aliases": [
+        "ExpressJS",
+        "Express JS"
+      ],
+      "learn": [
+        "Routing and middleware",
+        "Building REST APIs",
+        "Connecting Express to a database"
+      ]
+    },
+    {
+      "name": "Django",
+      "category": "Web & Frameworks",
+      "aliases": [],
+      "learn": [
+        "Models, views and templates",
+        "Django ORM and admin site",
+        "Django REST framework basics"
+      ]
+    },
+    {
+      "name": "Flask",
+      "category": "Web & Frameworks",
+      "aliases": [],
+      "learn": [
+        "Routes and templates",
+        "Flask with SQLAlchemy",
+        "Building a small REST API in Flask"
+      ]
+    },
+    {
+      "name": "FastAPI",
+      "category": "Web & Frameworks",
+      "aliases": [],
+      "learn": [
+        "Path and query parameters",
+        "Pydantic models",
+        "Async endpoints and automatic docs"
+      ]
+    },
+    {
+      "name": "Spring Boot",
+      "category": "Web & Frameworks",
+      "aliases": [
+        "SpringBoot",
+        "Spring Framework"
+      ],
+      "learn": [
+        "Spring Boot project setup",
+        "Controllers, services and repositories",
+        "Spring Data JPA and REST APIs"
+      ]
+    },
+    {
+      "name": "Bootstrap",
+      "category": "Web & Frameworks",
+      "aliases": [],
+      "learn": [
+        "Grid system and utilities",
+        "Responsive components",
+        "Customising Bootstrap themes"
+      ]
+    },
+    {
+      "name": "Tailwind CSS",
+      "category": "Web & Frameworks",
+      "aliases": [
+        "Tailwind",
+        "TailwindCSS"
+      ],
+      "learn": [
+        "Utility-first classes",
+        "Responsive variants",
+        "Building reusable components"
+      ]
+    },
+    {
+      "name": "REST API",
+      "category": "Web & Frameworks",
+      "aliases": [
+        "RESTful",
+        "REST APIs",
+        "RESTful API",
+        "RESTful APIs",
+        "Web API",
+        "Web APIs"
+      ],
+      "learn": [
+        "HTTP methods and status codes",
+        "Designing REST endpoints",
+        "Authentication (JWT / API keys)"
+      ],
+      "case_sensitive_aliases": [
+        "REST"
+      ]
+    },
+    {
+      "name": "Pandas",
+      "category": "Data & Analytics",
+      "aliases": [],
+      "learn": [
+        "DataFrames and Series",
+        "Cleaning and filtering data",
+        "GroupBy, merge and pivot tables"
+      ]
+    },
+    {
+      "name": "NumPy",
+      "category": "Data & Analytics",
+      "aliases": [],
+      "learn": [
+        "Arrays and broadcasting",
+        "Vectorised operations",
+        "Linear algebra functions"
+      ]
+    },
+    {
+      "name": "Matplotlib",
+      "category": "Data & Analytics",
+      "aliases": [
+        "Seaborn"
+      ],
+      "learn": [
+        "Line, bar and scatter plots",
+        "Subplots and customisation",
+        "Statistical plots with Seaborn"
+      ]
+    },
+    {
+      "name": "Statistics",
+      "category": "Data & Analytics",
+      "aliases": [
+        "Statistical Analysis",
+        "Probability and Statistics",
+        "Probability & Statistics",
+        "Hypothesis Testing"
+      ],
+      "learn": [
+        "Mean, variance and distributions",
+        "Hypothesis testing",
+        "Correlation and regression"
+      ]
+    },
+    {
+      "name": "Data Visualization",
+      "category": "Data & Analytics",
+      "aliases": [
+        "Data Visualisation",
+        "Data Viz"
+      ],
+      "learn": [
+        "Choosing the right chart",
+        "Dashboard design principles",
+        "Storytelling with data"
+      ]
+    },
+    {
+      "name": "Data Cleaning",
+      "category": "Data & Analytics",
+      "aliases": [
+        "Data Preprocessing",
+        "Data Pre-processing",
+        "Data Wrangling",
+        "Data Preparation",
+        "Data Cleansing"
+      ],
+      "learn": [
+        "Handling missing values",
+        "Removing duplicates and outliers",
+        "Data type conversion and validation"
+      ]
+    },
+    {
+      "name": "Excel",
+      "category": "Data & Analytics",
+      "aliases": [
+        "MS Excel",
+        "Microsoft Excel",
+        "Advanced Excel",
+        "Spreadsheet",
+        "Spreadsheets",
+        "Google Sheets"
+      ],
+      "learn": [
+        "Formulas and lookup functions",
+        "Pivot tables",
+        "Charts and conditional formatting"
+      ]
+    },
+    {
+      "name": "Power BI",
+      "category": "Data & Analytics",
+      "aliases": [
+        "PowerBI",
+        "Microsoft Power BI"
+      ],
+      "learn": [
+        "Importing and modelling data",
+        "DAX basics",
+        "Building interactive dashboards"
+      ]
+    },
+    {
+      "name": "Tableau",
+      "category": "Data & Analytics",
+      "aliases": [],
+      "learn": [
+        "Connecting to data sources",
+        "Calculated fields",
+        "Dashboards and stories"
+      ]
+    },
+    {
+      "name": "Jupyter Notebook",
+      "category": "Data & Analytics",
+      "aliases": [
+        "Jupyter",
+        "Google Colab",
+        "Colab",
+        "IPython"
+      ],
+      "learn": [
+        "Running cells and markdown",
+        "Exploratory data analysis",
+        "Sharing notebooks via Colab or GitHub"
+      ]
+    },
+    {
+      "name": "Machine Learning",
+      "category": "Machine Learning",
+      "aliases": [
+        "Machine-Learning"
+      ],
+      "learn": [
+        "Supervised vs unsupervised learning",
+        "Model evaluation (accuracy, precision, recall)",
+        "Overfitting and regularisation"
+      ],
+      "case_sensitive_aliases": [
+        "ML"
+      ]
+    },
+    {
+      "name": "Deep Learning",
+      "category": "Machine Learning",
+      "aliases": [
+        "Neural Networks",
+        "Neural Network",
+        "CNN",
+        "LSTM"
+      ],
+      "learn": [
+        "Neural network basics",
+        "CNNs and RNNs",
+        "Training models on Google Colab"
+      ]
+    },
+    {
+      "name": "Scikit-learn",
+      "category": "Machine Learning",
+      "aliases": [
+        "Scikit learn",
+        "Sklearn",
+        "scikitlearn"
+      ],
+      "learn": [
+        "Train/test split and pipelines",
+        "Classification and regression models",
+        "Cross-validation and metrics"
+      ]
+    },
+    {
+      "name": "TensorFlow",
+      "category": "Machine Learning",
+      "aliases": [
+        "Keras"
+      ],
+      "learn": [
+        "Tensors and the Keras API",
+        "Building and training a model",
+        "Saving and deploying models"
+      ]
+    },
+    {
+      "name": "PyTorch",
+      "category": "Machine Learning",
+      "aliases": [],
+      "learn": [
+        "Tensors and autograd",
+        "Building nn.Module models",
+        "Training loops and datasets"
+      ]
+    },
+    {
+      "name": "NLP",
+      "category": "Machine Learning",
+      "aliases": [
+        "Natural Language Processing",
+        "Text Mining"
+      ],
+      "learn": [
+        "Text pre-processing and tokenisation",
+        "TF-IDF and word embeddings",
+        "A text classification mini project"
+      ]
+    },
+    {
+      "name": "Computer Vision",
+      "category": "Machine Learning",
+      "aliases": [
+        "OpenCV",
+        "Image Processing",
+        "Image Recognition"
+      ],
+      "learn": [
+        "Image processing with OpenCV",
+        "CNNs for image classification",
+        "Object detection basics"
+      ]
+    },
+    {
+      "name": "DBMS",
+      "category": "Databases",
+      "aliases": [
+        "RDBMS",
+        "Database Management System",
+        "Database Management Systems"
+      ],
+      "learn": [
+        "ER model and relational model",
+        "Normalisation (1NF to BCNF)",
+        "Transactions and ACID properties"
+      ]
+    },
+    {
+      "name": "MySQL",
+      "category": "Databases",
+      "aliases": [],
+      "learn": [
+        "Installing MySQL and Workbench",
+        "Creating tables and constraints",
+        "Stored procedures basics"
+      ]
+    },
+    {
+      "name": "PostgreSQL",
+      "category": "Databases",
+      "aliases": [
+        "Postgres",
+        "Postgre SQL"
+      ],
+      "learn": [
+        "Setting up PostgreSQL",
+        "JSON and advanced data types",
+        "Indexing and EXPLAIN"
+      ]
+    },
+    {
+      "name": "MongoDB",
+      "category": "Databases",
+      "aliases": [
+        "Mongo DB",
+        "Mongo"
+      ],
+      "learn": [
+        "Documents and collections",
+        "CRUD and aggregation pipeline",
+        "Schema design in NoSQL"
+      ]
+    },
+    {
+      "name": "Oracle",
+      "category": "Databases",
+      "aliases": [
+        "Oracle Database",
+        "Oracle DB"
+      ],
+      "learn": [
+        "Oracle architecture overview",
+        "SQL*Plus and PL/SQL",
+        "Tablespaces and users"
+      ]
+    },
+    {
+      "name": "SQL Server",
+      "category": "Databases",
+      "aliases": [
+        "MS SQL",
+        "MSSQL",
+        "Microsoft SQL Server",
+        "T-SQL"
+      ],
+      "learn": [
+        "SSMS basics",
+        "T-SQL queries",
+        "Backup and security features"
+      ]
+    },
+    {
+      "name": "Database Design",
+      "category": "Databases",
+      "aliases": [
+        "ER Diagram",
+        "ER Diagrams",
+        "Normalization",
+        "Normalisation",
+        "Schema Design",
+        "Database Schema",
+        "Entity Relationship"
+      ],
+      "learn": [
+        "ER diagrams",
+        "Normalisation and keys",
+        "Designing a schema for a mini project"
+      ]
+    },
+    {
+      "name": "Query Optimization",
+      "category": "Databases",
+      "aliases": [
+        "Query Optimisation",
+        "Query Tuning",
+        "SQL Tuning",
+        "Performance Tuning",
+        "Database Indexing"
+      ],
+      "learn": [
+        "Indexes and execution plans",
+        "Rewriting slow queries",
+        "Partitioning and caching basics"
+      ]
+    },
+    {
+      "name": "Backup and Recovery",
+      "category": "Databases",
+      "aliases": [
+        "Backup & Recovery",
+        "Database Backup",
+        "Disaster Recovery",
+        "Backup and Restore"
+      ],
+      "learn": [
+        "Full, incremental and differential backups",
+        "Point-in-time recovery",
+        "Disaster recovery planning"
+      ]
+    },
+    {
+      "name": "Database Administration",
+      "category": "Databases",
+      "aliases": [
+        "DBA",
+        "Database Admin",
+        "Database Administrator"
+      ],
+      "learn": [
+        "User and privilege management",
+        "Monitoring and maintenance",
+        "High availability basics"
+      ]
+    },
+    {
+      "name": "Data Structures",
+      "category": "CS Fundamentals",
+      "aliases": [
+        "DSA",
+        "Data Structure",
+        "Data Structures and Algorithms"
+      ],
+      "learn": [
+        "Arrays, linked lists, stacks and queues",
+        "Trees and graphs",
+        "Hashing and heaps"
+      ]
+    },
+    {
+      "name": "Algorithms",
+      "category": "CS Fundamentals",
+      "aliases": [
+        "Algorithm",
+        "DSA",
+        "Data Structures and Algorithms"
+      ],
+      "learn": [
+        "Sorting and searching",
+        "Recursion and dynamic programming",
+        "Time and space complexity"
+      ]
+    },
+    {
+      "name": "OOP",
+      "category": "CS Fundamentals",
+      "aliases": [
+        "OOPs",
+        "OOPS",
+        "Object Oriented Programming",
+        "Object-Oriented Programming",
+        "Object Oriented",
+        "Object-Oriented"
+      ],
+      "learn": [
+        "Classes and objects",
+        "Inheritance and polymorphism",
+        "Encapsulation and abstraction"
+      ]
+    },
+    {
+      "name": "Operating Systems",
+      "category": "CS Fundamentals",
+      "aliases": [
+        "Operating System",
+        "OS Concepts"
+      ],
+      "learn": [
+        "Processes and threads",
+        "Memory management",
+        "File systems and scheduling"
+      ]
+    },
+    {
+      "name": "Computer Networks",
+      "category": "CS Fundamentals",
+      "aliases": [
+        "Computer Network",
+        "Computer Networking",
+        "TCP/IP",
+        "OSI Model"
+      ],
+      "learn": [
+        "OSI and TCP/IP models",
+        "IP addressing and subnetting",
+        "DNS, HTTP and routing"
+      ]
+    },
+    {
+      "name": "Software Testing",
+      "category": "CS Fundamentals",
+      "aliases": [
+        "Unit Testing",
+        "JUnit",
+        "pytest",
+        "Test Cases",
+        "Test Automation",
+        "Selenium",
+        "QA Testing"
+      ],
+      "learn": [
+        "Unit testing basics",
+        "Writing test cases",
+        "Automated testing tools"
+      ]
+    },
+    {
+      "name": "Agile",
+      "category": "CS Fundamentals",
+      "aliases": [
+        "Scrum",
+        "Agile Methodology",
+        "Agile Methodologies",
+        "Kanban"
+      ],
+      "learn": [
+        "Scrum roles and ceremonies",
+        "User stories and sprints",
+        "Working with Jira or Trello"
+      ]
+    },
+    {
+      "name": "Cloud Computing",
+      "category": "CS Fundamentals",
+      "aliases": [
+        "AWS",
+        "Amazon Web Services",
+        "Azure",
+        "Google Cloud",
+        "GCP"
+      ],
+      "learn": [
+        "Cloud service models (IaaS, PaaS, SaaS)",
+        "Deploying an app on a cloud platform",
+        "Basic cloud security and billing"
+      ]
+    },
+    {
+      "name": "Git",
+      "category": "Tools & DevOps",
+      "aliases": [],
+      "learn": [
+        "init, add, commit and push",
+        "Branching and merging",
+        "Pull requests and resolving conflicts"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "category": "Tools & DevOps",
+      "aliases": [
+        "Git Hub",
+        "github.com"
+      ],
+      "learn": [
+        "Creating and cloning repositories",
+        "Pull requests and issues",
+        "GitHub Pages and Actions basics"
+      ]
+    },
+    {
+      "name": "Linux",
+      "category": "Tools & DevOps",
+      "aliases": [
+        "Ubuntu",
+        "Unix",
+        "Debian",
+        "Fedora"
+      ],
+      "learn": [
+        "Basic commands and file permissions",
+        "Package management and processes",
+        "Networking commands"
+      ]
+    },
+    {
+      "name": "Docker",
+      "category": "Tools & DevOps",
+      "aliases": [],
+      "learn": [
+        "Images and containers",
+        "Writing a Dockerfile",
+        "docker-compose basics"
+      ]
+    },
+    {
+      "name": "Postman",
+      "category": "Tools & DevOps",
+      "aliases": [],
+      "learn": [
+        "Sending API requests",
+        "Collections and environments",
+        "Writing simple API tests"
+      ]
+    },
+    {
+      "name": "Cybersecurity",
+      "category": "Cybersecurity",
+      "aliases": [
+        "Cyber Security",
+        "Cyber-security",
+        "Information Security",
+        "InfoSec"
+      ],
+      "learn": [
+        "CIA triad and threat types",
+        "Common attacks (phishing, malware, DDoS)",
+        "Security policies and best practices"
+      ]
+    },
+    {
+      "name": "Network Security",
+      "category": "Cybersecurity",
+      "aliases": [
+        "Firewall",
+        "Firewalls",
+        "IDS",
+        "IPS",
+        "Intrusion Detection",
+        "VPN"
+      ],
+      "learn": [
+        "Firewalls and VPNs",
+        "IDS/IPS concepts",
+        "Securing network protocols"
+      ]
+    },
+    {
+      "name": "Cryptography",
+      "category": "Cybersecurity",
+      "aliases": [
+        "Encryption",
+        "Cryptographic",
+        "Hashing",
+        "Cipher",
+        "Ciphers"
+      ],
+      "learn": [
+        "Symmetric vs asymmetric encryption",
+        "Hashing and digital signatures",
+        "TLS/SSL basics"
+      ]
+    },
+    {
+      "name": "Penetration Testing",
+      "category": "Cybersecurity",
+      "aliases": [
+        "Pen Testing",
+        "Pentesting",
+        "Pen-testing",
+        "Ethical Hacking",
+        "VAPT",
+        "Vulnerability Assessment"
+      ],
+      "learn": [
+        "Reconnaissance and scanning",
+        "Exploitation basics in a safe lab",
+        "Writing a vulnerability report"
+      ]
+    },
+    {
+      "name": "SIEM",
+      "category": "Cybersecurity",
+      "aliases": [
+        "Splunk",
+        "Security Information and Event Management"
+      ],
+      "learn": [
+        "Log collection and correlation",
+        "Using Splunk or the ELK stack",
+        "Writing alert rules"
+      ]
+    },
+    {
+      "name": "Incident Response",
+      "category": "Cybersecurity",
+      "aliases": [
+        "Incident Handling",
+        "Incident Management"
+      ],
+      "learn": [
+        "Incident response lifecycle",
+        "Log analysis and triage",
+        "Writing an incident report"
+      ]
+    },
+    {
+      "name": "OWASP",
+      "category": "Cybersecurity",
+      "aliases": [
+        "OWASP Top 10"
+      ],
+      "learn": [
+        "OWASP Top 10 vulnerabilities",
+        "SQL injection and XSS basics",
+        "Secure coding practices"
+      ]
+    },
+    {
+      "name": "Risk Assessment",
+      "category": "Cybersecurity",
+      "aliases": [
+        "Risk Analysis",
+        "Threat Modeling",
+        "Threat Modelling",
+        "Risk Management"
+      ],
+      "learn": [
+        "Identifying assets and threats",
+        "Risk matrices",
+        "Basic compliance frameworks (ISO 27001)"
+      ]
+    },
+    {
+      "name": "Wireshark",
+      "category": "Cybersecurity",
+      "aliases": [],
+      "learn": [
+        "Capturing packets",
+        "Display filters",
+        "Analysing TCP and HTTP traffic"
+      ]
+    },
+    {
+      "name": "Nmap",
+      "category": "Cybersecurity",
+      "aliases": [],
+      "learn": [
+        "Host discovery and port scans",
+        "Service and version detection",
+        "Reading Nmap output"
+      ]
+    },
+    {
+      "name": "Metasploit",
+      "category": "Cybersecurity",
+      "aliases": [],
+      "learn": [
+        "Framework modules",
+        "Exploits and payloads in a lab",
+        "Post-exploitation basics"
+      ]
+    },
+    {
+      "name": "Burp Suite",
+      "category": "Cybersecurity",
+      "aliases": [
+        "Burp"
+      ],
+      "learn": [
+        "Intercepting proxy",
+        "Scanning web applications",
+        "Testing authentication flaws"
+      ]
+    },
+    {
+      "name": "Kali Linux",
+      "category": "Cybersecurity",
+      "aliases": [
+        "Kali"
+      ],
+      "learn": [
+        "Installing Kali in a virtual machine",
+        "Overview of common tools",
+        "Practising on legal labs (TryHackMe, HackTheBox)"
+      ]
+    }
+  ]
+}
